@@ -1,0 +1,5 @@
+1.JSON a txt: JSON ma strukturę (klucze i wartości), więc łatwo zapisywać i odczytywać obiekty. Plik .txt to tylko zwykły tekst bez struktury.
+
+2.Brak pustego konstruktora: Biblioteka Jackson nie będzie mogła utworzyć obiektu Student, więc deserializacja zakończy się błędem.
+
+3.Transient: Pole oznaczone transient nie jest zapisywane podczas serializacji.
